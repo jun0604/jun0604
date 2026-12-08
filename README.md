@@ -36,7 +36,7 @@ My primary research interest lies in developing AI for medical diagnosis and pre
 - 한림대학교 의료 AI 연구역량 강화 탐구 세미나 참여
 - 한림대학교 2026-1학기 SW교과목(인공지능의이해) 멘토링 진행
 - 한림대학교 2026-2학기 SW교과목(뇌공학신호분석) 멘토링 진행
-- [한림대학교 2026 의료AI 글로벌 현장학습 프로그램 참여 (MEDICA 2026, International Joint Symposium)]([https://mmc.hallym.ac.kr/](https://www.bifold.berlin/news-events/events/view/event-details/international-joint-symposium-bifold-hallym-university-korea))
+- [한림대학교 2026 의료AI 글로벌 현장학습 프로그램 참여 (MEDICA 2026, International Joint Symposium)](https://www.bifold.berlin/news-events/events/view/event-details/international-joint-symposium-bifold-hallym-university-korea)
 --------------------------------------------------------------------------------------------------------------------
 ### 🚀 Club
 - 선문대학교 컴퓨터공학과 학생회 부원
