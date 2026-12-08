@@ -36,6 +36,7 @@ My primary research interest lies in developing AI for medical diagnosis and pre
 - 한림대학교 의료 AI 연구역량 강화 탐구 세미나 참여
 - 한림대학교 2026-1학기 SW교과목(인공지능의이해) 멘토링 진행
 - 한림대학교 2026-2학기 SW교과목(뇌공학신호분석) 멘토링 진행
+- [한림대학교 2026 의료AI 글로벌 현장학습 프로그램 참여 (MEDICA 2026, International Joint Symposium)]([https://mmc.hallym.ac.kr/](https://www.bifold.berlin/news-events/events/view/event-details/international-joint-symposium-bifold-hallym-university-korea))
 --------------------------------------------------------------------------------------------------------------------
 ### 🚀 Club
 - 선문대학교 컴퓨터공학과 학생회 부원
@@ -52,6 +53,7 @@ My primary research interest lies in developing AI for medical diagnosis and pre
 - 선문대학교 ESG사회공헌센터 봉사활동 우수사례 공모전 장려상 (선문대학YMCA)
 - 한림대학교 2025 인공지능융합학부 학술제 1등 (WOM)
 - 한림대학교 2026 교내 SW중심대학 에세이 공모전 우수작 선정
+- 한림대학교 2026-2 캡스톤디자인 경진대회 동상 수상 (앵커교육센터)
 --------------------------------------------------------------------------------------------------------------------
 ### 🐾 Program
 | 프로그램명 | 설명 | 주관 | 기간 |
