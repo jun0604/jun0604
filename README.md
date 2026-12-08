@@ -15,12 +15,13 @@ My primary research interest lies in developing AI for medical diagnosis and pre
 --------------------------------------------------------------------------------------------------------------------
 ### 🎓 Education
 - **B.A.** in Media and Comuunication, Advertising & Public Relations Major, Sunmmon University, Asan, Korea (2015.03~2021.02)
-- Artificial Intelligence Convergence, AI Medical Convergence Major, Hallym University, Chuncheon, Korea (2025.03~present)
+- **B.S.** in Artificial Intelligence Convergence, AI Medical Convergence Major, Hallym University, Chuncheon, Korea (2025.03~2027.02)
+- **M.S.** in Digital Healthcare AX, AX Innovation School, Hallym University, Chuncheon, Korea (2027.03~present)
 --------------------------------------------------------------------------------------------------------------------
 ### 👔 Career
 - Chungcheongnam-do Public Interest Activity Support Center (2021.03~2022.02)
 - [MMC Lab](https://mmc.hallym.ac.kr/) Undergraduate Research Student (2025.03~2025.12)
-- [IAI Lab](https://sites.google.com/view/iai-hallym) Undergraduate Research Student (2026.01~present)
+- [IAI Lab](https://sites.google.com/view/iai-hallym) Undergraduate Research Student (2026.01~2027.02)
 --------------------------------------------------------------------------------------------------------------------
 ### 📖 Experience
 - 대학YMCA전국연맹 한일교류행사 운영 (한국-일본 대학생 문화교류) 
