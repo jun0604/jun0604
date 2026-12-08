@@ -16,7 +16,7 @@ My primary research interest lies in developing AI for medical diagnosis and pre
 ### 🎓 Education
 - (2015.03~2021.02) **B.A.** in Media and Comuunication, Advertising & Public Relations Major, Sunmmon University, Asan, Korea
 - (2025.03~2027.02) **B.S.** in Artificial Intelligence Convergence, AI Medical Convergence Major, Hallym University, Chuncheon, Korea
-- (2027.03~present) **M.S.** in Digital Healthcare AX, AX Innovation School, Hallym University, Chuncheon, Korea (Supervisor: Prof. Keun-Tae Kim)
+- (2027.03~present) **M.S. Candidate** in Digital Healthcare AX, AX Innovation School, Hallym University, Chuncheon, Korea (Supervisor: Prof. Keun-Tae Kim)
 --------------------------------------------------------------------------------------------------------------------
 ### 👔 Career
 - (2021.03~2022.02) Chungcheongnam-do Public Interest Activity Support Center
