@@ -14,14 +14,14 @@ My primary research interest lies in developing AI for medical diagnosis and pre
 
 --------------------------------------------------------------------------------------------------------------------
 ### 🎓 Education
-- **B.A.** in Media and Comuunication, Advertising & Public Relations Major, Sunmmon University, Asan, Korea (2015.03~2021.02)
-- **B.S.** in Artificial Intelligence Convergence, AI Medical Convergence Major, Hallym University, Chuncheon, Korea (2025.03~2027.02)
-- **M.S.** in Digital Healthcare AX, AX Innovation School, Hallym University, Chuncheon, Korea (2027.03~present) (Supervisor: Prof. Keun-Tae Kim)
+- (2015.03~2021.02) **B.A.** in Media and Comuunication, Advertising & Public Relations Major, Sunmmon University, Asan, Korea
+- (2025.03~2027.02) **B.S.** in Artificial Intelligence Convergence, AI Medical Convergence Major, Hallym University, Chuncheon, Korea
+- (2027.03~present) **M.S.** in Digital Healthcare AX, AX Innovation School, Hallym University, Chuncheon, Korea (Supervisor: Prof. Keun-Tae Kim)
 --------------------------------------------------------------------------------------------------------------------
 ### 👔 Career
-- Chungcheongnam-do Public Interest Activity Support Center (2021.03~2022.02)
-- [MMC Lab](https://mmc.hallym.ac.kr/) Undergraduate Research Student (2025.03~2025.12)
-- [IAI Lab](https://sites.google.com/view/iai-hallym) Undergraduate Research Student (2026.01~2027.02)
+- (2021.03~2022.02) Chungcheongnam-do Public Interest Activity Support Center
+- (2025.03~2025.12) Undergraduate Research Student, [MMC Lab](https://mmc.hallym.ac.kr/), Hallym University (Supervisor: Prof. Jong-Uk Hou)
+- (2026.01~2027.02) Undergraduate Research Student, [IAI Lab](https://sites.google.com/view/iai-hallym), Hallym University (Supervisor: Prof. Keun-Tae Kim)
 --------------------------------------------------------------------------------------------------------------------
 ### 📖 Experience
 - 대학YMCA전국연맹 한일교류행사 운영 (한국-일본 대학생 문화교류) 
